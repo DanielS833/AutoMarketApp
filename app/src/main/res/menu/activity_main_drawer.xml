@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/fragmentTiendaCoches"
+            android:title="AutoMarket" />
+
+        <item
+            android:id="@+id/fragmentFavorites"
+            android:title="Favoritos" />
+
+        <item
+            android:id="@+id/fragmentDaniel"
+            android:title="Mis coches" />
+
+        <item
+            android:id="@+id/fragmentEjemplo"
+            android:title="Vender tu coche" />
+
+        <item
+            android:id="@+id/fragmentProfile"
+            android:title="Perfil" />
+
+        <item
+            android:id="@+id/fragmentSettings"
+            android:title="Ajustes (URL backend)" />
+    </group>
+
+    <item
+        android:id="@+id/action_logout"
+        android:title="Cerrar sesión" />
+
+</menu>

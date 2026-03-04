@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+
+    <color name="blue">#6366F1</color>        
+    <color name="darkblue">#4338CA</color> 
+    <color name="purple">#A78BFA</color>      
+
+
+    <color name="background_light">#0F172A</color>  
+    <color name="card_background">#111827</color>    
+
+
+    <color name="text_primary">#E5E7EB</color>      
+    <color name="text_secondary">#9CA3AF</color>    
+
+    <color name="error_color">#F87171</color>        
+</resources>
